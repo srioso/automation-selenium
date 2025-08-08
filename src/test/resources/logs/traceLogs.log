@@ -1,0 +1,34 @@
+11:01:47.496 INFO  AUTOMATION - beforeAll
+11:01:47.497 DEBUG AUTOMATION - Borrando las carpetas de evidencias
+11:01:47.550 INFO  AUTOMATION - before: Verify Scroll Up using 'Arrow' button and Scroll Down functionality
+11:01:47.550 DEBUG AUTOMATION - Asignando valor CHROME por defecto
+11:01:47.551 DEBUG AUTOMATION - Inicializando driver: CHROME
+11:01:53.157 DEBUG AUTOMATION - Maximizando pantalla
+11:01:53.550 DEBUG AUTOMATION - Borrando cookies
+11:01:53.558 DEBUG AUTOMATION - Asignando driver al webdriver provider
+11:01:53.562 INFO  AUTOMATION - Navegando a la url
+11:02:02.639 INFO  AUTOMATION - Esperando que la página HomePage cargue
+11:02:02.660 INFO  AUTOMATION - HomePage ha cargado satisfactoriamente
+11:02:02.660 INFO  AUTOMATION - Verificando la pagina de Home
+11:02:02.672 INFO  AUTOMATION - Haciendo scroll down de la pagina
+11:02:02.804 INFO  AUTOMATION - Verificando texto del Bottom Home Page
+11:02:02.868 INFO  AUTOMATION - Verificando texto del Top Home Page
+11:02:02.883 INFO  AUTOMATION - after: Verify Scroll Up using 'Arrow' button and Scroll Down functionality, status: PASSED
+11:02:02.883 DEBUG AUTOMATION - Matando el driver
+11:02:02.978 INFO  AUTOMATION - before: Verify Scroll Up without 'Arrow' button and Scroll Down functionality
+11:02:02.978 DEBUG AUTOMATION - Asignando valor CHROME por defecto
+11:02:02.978 DEBUG AUTOMATION - Inicializando driver: CHROME
+11:02:03.658 DEBUG AUTOMATION - Maximizando pantalla
+11:02:04.035 DEBUG AUTOMATION - Borrando cookies
+11:02:04.038 DEBUG AUTOMATION - Asignando driver al webdriver provider
+11:02:04.039 INFO  AUTOMATION - Navegando a la url
+11:02:12.388 INFO  AUTOMATION - Esperando que la página HomePage cargue
+11:02:12.405 INFO  AUTOMATION - HomePage ha cargado satisfactoriamente
+11:02:12.405 INFO  AUTOMATION - Verificando la pagina de Home
+11:02:12.413 INFO  AUTOMATION - Haciendo scroll down de la pagina
+11:02:12.535 INFO  AUTOMATION - Verificando texto del Bottom Home Page
+11:02:12.554 INFO  AUTOMATION - Haciendo scroll up de la pagina
+11:02:12.668 INFO  AUTOMATION - Verificando texto del Top Home Page
+11:02:12.685 INFO  AUTOMATION - after: Verify Scroll Up without 'Arrow' button and Scroll Down functionality, status: PASSED
+11:02:12.685 DEBUG AUTOMATION - Matando el driver
+11:02:12.774 INFO  AUTOMATION - afterAll
